@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1007893479099",
+    "project_id": "parking-a7742",
+    "storage_bucket": "parking-a7742.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1007893479099:android:77836b36e63eb44099339e",
+        "android_client_info": {
+          "package_name": "com.example.parking_user"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1007893479099-ppp39mvbfbjrq74crtnt6frcg7a1q0kb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9DvYFM4o1NT2vJ08D-YZj1mHrWT_ExdQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1007893479099-ppp39mvbfbjrq74crtnt6frcg7a1q0kb.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
